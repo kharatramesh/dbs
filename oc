@@ -1,3 +1,6 @@
 https://console-openshift-console.apps.biryani.priartw.com
 
 Login to the console with user: "kubeadmin", and password: "GTRG9-b2dUQ-DsiVq-yvyAZ"
+
+Download OC and Kubectl commands on windows
+https://mirror.openshift.com/pub/openshift-v5/x86_64/clients/ocp/stable/openshift-client-windows.zip
