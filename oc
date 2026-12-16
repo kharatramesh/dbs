@@ -6,3 +6,13 @@ DEBUG Time elapsed per stage:
 IP Address of master node: 16.4.73.0
 Download OC and Kubectl commands on windows
 https://mirror.openshift.com/pub/openshift-v5/x86_64/clients/ocp/stable/openshift-client-windows.zip
+
+
+# download ac cli for windows
+
+https://cloud.alauda.io/attachments/knowledge/acp_cli/ac-windows-amd64.exe
+
+# download ac cli for linux
+
+wget https://cloud.alauda.io/attachments/knowledge/acp_cli/ac-linux-amd64
+
